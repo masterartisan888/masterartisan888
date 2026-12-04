@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @masterartisan888
 - 👀 I’m interested in ... Learning
-- 🌱 I’m currently learning ... Tableau
-- 💞️ I’m looking to collaborate on ... No thing
+- 🌱 I’m currently learning ... AI
+- 💞️ I’m looking to collaborate on ... AI
 - 📫 How to reach me ...
 
 <!---
